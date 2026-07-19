@@ -1,0 +1,29 @@
+.navbar-luxwatches {
+    background-color: #222222;
+    padding: 0.9rem 1.5rem;
+}
+
+.navbar-luxwatches .navbar-brand {
+    color: #f4f4f4;
+    font-weight: 600;
+    font-size: 1.15rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar-luxwatches .navbar-brand i {
+    font-size: 1.1rem;
+}
+
+.navbar-luxwatches .icon-btn {
+    background: none;
+    border: none;
+    color: #f4f4f4;
+    font-size: 1.25rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.navbar-luxwatches .icon-btn:hover {
+    color: #f4f4f4;
+}

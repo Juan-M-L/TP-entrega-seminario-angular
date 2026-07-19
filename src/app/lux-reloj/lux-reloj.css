@@ -1,0 +1,16 @@
+.watch-content {
+    display: flex;
+    flex-direction: row;
+    color: #f4f4f4;
+    margin: 40px;
+
+    img {
+        height: 600px;
+    }
+}
+
+.watch-info {
+    display: flex;
+    flex-direction: column;
+    padding-left: 30px;
+}

@@ -1,0 +1,28 @@
+.lux-body {
+  background-color: #222222;
+}
+
+.intro-text {
+  background-color: #222222;
+  color: #f4f4f4;
+}
+
+.intro-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.intro-paragraph {
+  max-width: 850px;
+  font-size: 0.9rem;
+  color: #f4f4f4;
+  line-height: 1.6;
+}
+
+.bottom-logo {
+  background-color: #111111;
+  color: #f4f4f4;
+  font-weight: 600;
+  font-size: 1.15rem;
+  padding: 1.15rem;
+}

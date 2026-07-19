@@ -1,0 +1,11 @@
+<section class="oportunidades py-4">
+  <h2 class="text-center text-white mb-4">{{ title }}</h2>
+
+  <div class="row row-cols-2 row-cols-md-5 g-3 justify-content-center px-3">
+    @for (product of slides; track product) {
+      <app-product-card [product]="product"></app-product-card>
+    } @empty {
+      <p>Vacío</p>
+    }
+  </div>
+</section>

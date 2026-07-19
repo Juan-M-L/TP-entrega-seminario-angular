@@ -1,0 +1,12 @@
+.lux-footer {
+  background-color: #222222;
+  padding: 1.6rem 2.0rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+
+.footer-text {
+  background-color: #222222;
+  color: #f4f4f4;
+}
